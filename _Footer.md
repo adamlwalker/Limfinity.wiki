@@ -1,0 +1,1 @@
+[Limfinity](https://ruro.com/software/limfinity) is a registered trademark of Ruro, Inc. This repo and wiki is open resource for configuring Limfinity 6.x.x
